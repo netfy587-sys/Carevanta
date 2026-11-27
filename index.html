@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carevanta | Home Health Habits, Hygiene and Household Safety Basics</title>
+<meta name="description" content="Carevanta is an independent reading space about everyday home care: hygiene habits, first-aid kit basics, safe storage and knowing when to ask a professional.">
+
+<!-- Google AdSense / Google Ads script: paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--denim:#2F5F93;--denim-d:#234A74;--denim-l:#EAF1F9;--red:#D9534F;--ink:#1D2F45;--white:#fff;--text:#27384D;--muted:#5D7086;--line:#DCE5EF;--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Open Sans',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.78;font-size:17px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--denim-d)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-family:'Bitter',Georgia,serif;font-weight:700;line-height:1.2;color:var(--ink)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:780px}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand span{font-family:'Bitter',serif;font-weight:700;font-size:1.6rem}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.93rem}
+nav a:hover{color:var(--denim)}
+.hero{background:var(--denim-l);padding:66px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.hero-text{padding-bottom:70px}
+.hero h1{font-size:clamp(2.4rem,4.8vw,3.9rem);margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--denim)}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:530px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--denim);color:#fff;text-decoration:none;padding:15px 30px;border-radius:8px;font-weight:600;transition:background .2s}
+.btn:hover{background:var(--denim-d)}
+.hero-img{border-radius:var(--r) var(--r) 0 0;overflow:hidden;background:#a8c0dc}
+.hero-img img{width:100%;height:440px;object-fit:cover}
+.strip{background:var(--denim);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:20px 22px;font-weight:600;font-size:.97rem;display:flex;align-items:center;gap:12px}
+.strip div+div{border-left:1px solid rgba(255,255,255,.22)}
+.strip i{display:block;width:26px;height:26px;border-radius:50%;background:#fff;position:relative;flex:none}
+.strip i::before,.strip i::after{content:"";position:absolute;background:var(--red);border-radius:2px}
+.strip i::before{left:11px;top:6px;width:4px;height:14px}
+.strip i::after{left:6px;top:11px;width:14px;height:4px}
+section{padding:84px 0}
+.tint{background:var(--denim-l)}
+.sec-head{max-width:700px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:14px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.intro h2{font-size:clamp(1.9rem,3.2vw,2.5rem)}
+.intro p{margin-bottom:20px;color:var(--muted)}
+.hyg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.hg{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;border-top:5px solid var(--denim)}
+.hg:nth-child(2){border-top-color:var(--red)}
+.hg:nth-child(3){border-top-color:var(--ink)}
+.hg h3{font-size:1.3rem;margin-bottom:10px}
+.hg p{color:var(--muted);font-size:.98rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#a8c0dc}
+.pic img{width:100%;height:100%;min-height:440px;object-fit:cover}
+.split h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:18px}
+.split p{color:var(--muted);margin-bottom:18px}
+.kit{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.kit div{padding:18px 0 18px 42px;border-bottom:1px solid var(--line);position:relative}
+.kit div::before{content:"";position:absolute;left:3px;top:27px;width:16px;height:16px;background:var(--red);border-radius:3px;box-shadow:inset 0 0 0 4px #fff;border:2px solid var(--red)}
+.kit h3{font-size:1.15rem;margin-bottom:3px}
+.kit p{color:var(--muted);font-size:.96rem}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);font-size:.96rem;vertical-align:top}
+th{background:var(--ink);color:#fff;font-weight:600}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:700;color:var(--ink)}
+.safe{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.sf{display:grid;grid-template-columns:54px 1fr;gap:18px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.sf b{width:54px;height:54px;border-radius:12px;background:var(--denim);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Bitter',serif;font-size:1.4rem}
+.sf h3{font-size:1.2rem;margin-bottom:6px}
+.sf p{color:var(--muted);font-size:.97rem}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph{border-radius:var(--r);overflow:hidden;background:#a8c0dc}
+.gal img{width:100%;height:260px;object-fit:cover}
+.gal figcaption{font-size:.92rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--red)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:14px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--denim-l);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:var(--r);padding:32px 36px}
+.disclaimer h3{font-size:1.35rem;margin-bottom:12px}
+.disclaimer p{color:var(--muted);font-size:.96rem;margin-bottom:10px}
+footer{background:var(--ink);color:#A6B7CB;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:420px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.hero-grid,.intro,.split{grid-template-columns:1fr;gap:36px}
+.hero-text{padding-bottom:10px}
+.hero-img img{height:280px}
+.split.flip .pic{order:0}
+.strip .wrap{grid-template-columns:1fr 1fr}
+.strip div:nth-child(3){border-left:none}
+.hyg,.kit,.safe,.gal{grid-template-columns:1fr}
+.gal img{height:230px}
+.pic img{min-height:300px}
+section{padding:58px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Carevanta home">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#2F5F93"/><path d="M17 9h6v8h8v6h-8v8h-6v-8H9v-6h8z" fill="#fff"/></svg>
+      <span>Carevanta</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hygiene">Hygiene</a></li>
+        <li><a href="#kit">First-aid kit</a></li>
+        <li><a href="#safety">Home safety</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>A caring home is a <em>prepared home</em>.</h1>
+      <p>Carevanta is an independent reading space about everyday home care. We share general ideas on hygiene habits, first-aid kit basics, safe storage and knowing when to ask a professional.</p>
+      <a class="btn" href="#about">Start reading</a>
+    </div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=80" alt="Neatly arranged first-aid supplies" loading="eager"></div>
+  </div>
+</div>
+<div class="strip">
+  <div class="wrap">
+    <div><i></i>Hygiene habits</div>
+    <div><i></i>First-aid basics</div>
+    <div><i></i>Safe storage</div>
+    <div><i></i>When to ask for help</div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap intro">
+    <h2>Why Carevanta exists</h2>
+    <div>
+      <p>Most households run on small, unspoken routines: washing hands, checking a cupboard, knowing where the plasters are kept. When these routines are clear and simple, daily life tends to feel safer and calmer for everyone at home.</p>
+      <p>Carevanta was created to make those routines easy to understand. Each article looks at one practical topic in plain language, such as how to wash hands effectively, what a basic first-aid kit might contain or how to store household items safely.</p>
+      <p>We do not sell health products or give medical advice. Our aim is to share general, widely recommended ideas, and to remind readers that doctors, pharmacists and local health services are the right place for personal health questions.</p>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="hygiene" class="tint" style="padding-top:60px">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Everyday hygiene, kept simple</h2>
+      <p>Small, regular habits are among the most commonly recommended ways to keep a household feeling fresh and healthy.</p>
+    </div>
+    <div class="hyg">
+      <div class="hg"><h3>Wash hands well</h3><p>Use soap and clean water, lather for around twenty seconds, rinse and dry. Do it before eating and cooking and after using the toilet.</p></div>
+      <div class="hg"><h3>Keep surfaces tidy</h3><p>Wipe kitchen counters, door handles and shared items regularly, using suitable cleaning products as directed on the label.</p></div>
+      <div class="hg"><h3>Handle food carefully</h3><p>Keep raw and cooked foods separate, store leftovers promptly and follow the storage guidance on packaging.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=900&q=80" alt="Washing hands with soap under running water" loading="lazy"></div>
+    <div>
+      <h2>Why handwashing is still the favourite habit</h2>
+      <p>Health organisations around the world continue to highlight handwashing as a simple, effective everyday habit. Hands touch countless surfaces through the day, and washing them properly helps reduce what gets passed to food, faces and other people.</p>
+      <p>The key is thoroughness rather than speed. Wet your hands, apply soap, rub palms, backs of hands, between fingers and under nails, then rinse and dry on a clean towel. A child can learn it by singing a short song through while they scrub.</p>
+      <p>When soap and water are not available, many guides suggest an alcohol-based hand rub as a temporary alternative. Always follow the instructions on the product and the advice of your local health authority.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kit" class="tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Thinking about a basic first-aid kit</h2>
+      <p>Many national guides list similar everyday items. Check your local health authority for a recommended list and keep the kit where adults can find it quickly.</p>
+    </div>
+    <div class="kit">
+      <div><h3>Adhesive dressings</h3><p>Plasters in various sizes for small cuts and grazes.</p></div>
+      <div><h3>Sterile gauze and tape</h3><p>For covering larger wounds and holding dressings in place.</p></div>
+      <div><h3>Antiseptic wipes</h3><p>For cleaning hands or the skin around minor wounds.</p></div>
+      <div><h3>Scissors and tweezers</h3><p>Small, clean tools kept only for the kit.</p></div>
+      <div><h3>Disposable gloves</h3><p>Useful when helping someone with a wound.</p></div>
+      <div><h3>Contact numbers</h3><p>A card listing local emergency numbers and family contacts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Making a home safer, room by room</h2>
+      <p>A short walk around the house with fresh eyes can reveal simple improvements.</p>
+    </div>
+    <div class="safe">
+      <div class="sf"><b>1</b><div><h3>Kitchen</h3><p>Keep knives and hot items out of children's reach, turn pan handles inward and store cleaning products away from food.</p></div></div>
+      <div class="sf"><b>2</b><div><h3>Bathroom</h3><p>Use non-slip mats, keep electrical items away from water and store medicines securely and in their original packaging.</p></div></div>
+      <div class="sf"><b>3</b><div><h3>Living areas</h3><p>Keep walkways clear, secure loose cables and rugs, and make sure stairs are well lit.</p></div></div>
+      <div class="sf"><b>4</b><div><h3>Bedrooms</h3><p>Keep night routes clear and light, and check that smoke alarms are fitted and tested as recommended.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Safe storage at a glance</h2>
+      <p>General ideas for common household items. Always follow product labels and local guidance.</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Item</th><th>Common advice</th><th>Why it matters</th></tr></thead>
+        <tbody>
+          <tr><td>Medicines</td><td>Store in a secure place, in original packaging, away from heat and children</td><td>Prevents accidental use and keeps them reliable</td></tr>
+          <tr><td>Cleaning products</td><td>Keep in original containers, never mix different products</td><td>Mixing some products can create harmful fumes</td></tr>
+          <tr><td>Sharp tools</td><td>Store in a drawer or block, out of children's reach</td><td>Reduces accidental injuries</td></tr>
+          <tr><td>Batteries and small items</td><td>Keep out of reach of young children and pets</td><td>Small items can be swallowed</td></tr>
+          <tr><td>Food</td><td>Follow storage and use-by instructions</td><td>Helps keep food safe to eat</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Around the home</h2></div>
+    <div class="gal">
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Bright, tidy living room" loading="lazy"></div><figcaption>A tidy home is easier to keep safe.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=700&q=80" alt="Soap and clean hands" loading="lazy"></div><figcaption>Clean hands are a simple everyday habit.</figcaption></figure>
+      <figure><div class="ph"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" alt="Healthcare professional talking with a patient" loading="lazy"></div><figcaption>Professionals are there for personal questions.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq" class="tint">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Common questions</h2></div>
+    <details><summary>Does Carevanta sell health products or give medical advice?</summary><p>No. Carevanta is an informational website. We do not sell medicines, first-aid kits, supplements or any other products or services, and we do not give medical advice, diagnosis or treatment.</p></details>
+    <details><summary>How often should I check my first-aid kit?</summary><p>Many guides suggest checking it a couple of times a year, replacing used items and removing anything past its expiry date.</p></details>
+    <details><summary>When should I call a doctor or emergency services?</summary><p>If someone is seriously hurt, unconscious, struggling to breathe or in immediate danger, call your local emergency number straight away. For non-urgent concerns, contact a doctor or local health service.</p></details>
+    <details><summary>Where can I find official health guidance?</summary><p>National and local health authorities and recognised health organisations publish reliable, up-to-date guidance. Your doctor or pharmacist can also answer personal questions.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Disclaimer</h3>
+      <p>The content on Carevanta is provided for general informational and educational purposes only. It is not medical advice and is not intended to diagnose, treat, cure or prevent any condition. It should not replace the advice of a qualified healthcare professional or official health authority.</p>
+      <p>Needs and circumstances differ between households. Please consult a doctor, pharmacist or qualified professional for personal health questions, and follow product labels and local guidance. In an emergency, contact your local emergency services immediately. Images are used for illustration only and do not represent or endorse any specific product, brand or service.</p>
+      <p>Carevanta does not sell products or services and makes no guarantees about results from applying the ideas shared here. Any decision you make is your own responsibility. Third-party advertising may appear on this site, and we are not responsible for the content of external advertisers.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Carevanta home">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M17 9h6v8h8v6h-8v8h-6v-8H9v-6h8z" fill="#2F5F93"/></svg>
+          <span>Carevanta</span>
+        </a>
+        <p>An independent reading space about everyday home care, hygiene habits and household safety.</p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Carevanta. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
